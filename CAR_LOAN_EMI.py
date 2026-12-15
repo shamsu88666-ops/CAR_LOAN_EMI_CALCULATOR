@@ -203,8 +203,8 @@ with col1:
     else:
         tenure_val = st.slider("Tenure (Months)", min_value=1, max_value=120, value=60)
     
-    # --- പലിശ നിരക്ക് പരിധി 50% ആക്കി മാറ്റി ---
-    int_rate = st.number_input("Interest Rate (% P.A.)", min_value=1.0, max_value=50.0, value=9.0, step=0.1)
+    # --- പലിശ നിരക്ക് പരിധി 100% ആക്കി മാറ്റി ---
+    int_rate = st.number_input("Interest Rate (% P.A.)", min_value=1.0, max_value=100.0, value=9.0, step=0.1)
     
     calc_method = st.radio("Interest Calculation Method", ["Diminishing", "Flat"], horizontal=True)
     
